@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Startup Idea Validator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>AI Startup Idea Validator</h1>
+      <p>Semantic NLP · Async market intelligence · ML ensemble</p>
+    </header>
+
+    <section class="input-panel">
+      <label for="idea">Your startup idea</label>
+      <textarea id="idea" rows="4" placeholder="e.g. AI fitness coach for personalized home workouts..."></textarea>
+      <div class="row">
+        <input id="category" placeholder="Category (optional)" />
+        <input id="apiKey" type="password" placeholder="X-API-Key (if enabled)" />
+      </div>
+      <button id="analyzeBtn">Analyze Idea</button>
+      <span id="status" class="status"></span>
+    </section>
+
+    <section id="results" class="results hidden">
+      <div class="score-card">
+        <div class="score-ring" id="scoreRing">—</div>
+        <div>
+          <h2 id="viabilityLabel">—</h2>
+          <p id="meta"></p>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="card"><h3>Sentiment</h3><pre id="sentiment"></pre></div>
+        <div class="card"><h3>Market</h3><pre id="market"></pre></div>
+        <div class="card"><h3>Keywords</h3><ul id="keywords"></ul></div>
+        <div class="card"><h3>Topics (LDA)</h3><ul id="topics"></ul></div>
+        <div class="card full"><h3>ML Predictions</h3><pre id="predictions"></pre></div>
+        <div class="card full"><h3>Insights</h3><ul id="insights"></ul></div>
+        <div class="card full"><h3>Suggestions</h3><ul id="suggestions"></ul></div>
+      </div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

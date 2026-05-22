@@ -1,0 +1,56 @@
+{
+  "Logistic Regression": {
+    "accuracy": 0.8812,
+    "precision": 0.8939,
+    "recall": 0.9593,
+    "f1": 0.9255,
+    "cv_mean": 0.8688,
+    "cv_std": 0.0302,
+    "confusion_matrix": [
+      [
+        23,
+        14
+      ],
+      [
+        5,
+        118
+      ]
+    ]
+  },
+  "Decision Tree": {
+    "accuracy": 0.8,
+    "precision": 0.8889,
+    "recall": 0.8455,
+    "f1": 0.8667,
+    "cv_mean": 0.7797,
+    "cv_std": 0.0234,
+    "confusion_matrix": [
+      [
+        24,
+        13
+      ],
+      [
+        19,
+        104
+      ]
+    ]
+  },
+  "KNN": {
+    "accuracy": 0.8562,
+    "precision": 0.8731,
+    "recall": 0.9512,
+    "f1": 0.9105,
+    "cv_mean": 0.8484,
+    "cv_std": 0.0403,
+    "confusion_matrix": [
+      [
+        20,
+        17
+      ],
+      [
+        6,
+        117
+      ]
+    ]
+  }
+}
